@@ -15,7 +15,9 @@ def scrape_first_table(context, url, pid_column=None, key="auto"):
     """
 
     page = context.new_page()
-    page.goto(url, wait_until="domcontentloaded")
+    page.goto(url, wait_until="networkidle")
+    page.wait_for_timeout(15000)
+    print("Page title after waiting:", page.title())
 
     try:
         page.wait_for_selector("table", timeout=10000)
