@@ -20,6 +20,11 @@ def scrape_first_table(context, url, pid_column=None, key="auto"):
     try:
         page.wait_for_selector("table", timeout=10000)
     except Exception:
+        html = page.content()
+    
+        with open("debug.html", "w", encoding="utf-8") as f:
+            f.write(html)
+    
         raise RuntimeError(
             f"No table found after 10s on page: {url}\n"
             f"Current URL: {page.url}\n"
