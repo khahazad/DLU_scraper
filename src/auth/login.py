@@ -7,24 +7,40 @@ def login(playwright: Playwright):
     email = os.getenv("APP_EMAIL")
     password = os.getenv("APP_PASSWORD")
 
-    browser = playwright.chromium.launch(headless=True)
-
+    browser = playwright.chromium.launch(
+        headless=True,
+        args=[
+            "--no-sandbox",
+            "--disable-dev-shm-usage",
+        ],
+    )
+    
     context = browser.new_context(
-        java_script_enabled=True,        
+        java_script_enabled=True,
         user_agent=(
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
             "AppleWebKit/537.36 (KHTML, like Gecko) "
             "Chrome/126.0.0.0 Safari/537.36"
         ),
-        viewport={"width": 1280, "height": 800},
+        viewport={"width": 1366, "height": 768},
+        screen={"width": 1366, "height": 768},
+        device_scale_factor=1,
+        is_mobile=False,
+        has_touch=False,
+        locale="en-US",
+        timezone_id="Europe/Paris",
+        color_scheme="light",
+        extra_http_headers={
+            "Accept-Language": "en-US,en;q=0.9,fr-FR;q=0.8,fr;q=0.7",
+        },
     )
-
+    
     # Reduce bandwidth
-    context.route("**/*", lambda route, request: (
-        route.abort()
-        if request.resource_type in ["image", "stylesheet"]
-        else route.continue_()
-    ))
+    #context.route("**/*", lambda route, request: (
+    #    route.abort()
+    #    if request.resource_type in ["image", "stylesheet"]
+    #    else route.continue_()
+    #))
 
     page = context.new_page()
     page.goto("https://demonicscans.org/signin.php", wait_until="domcontentloaded")
