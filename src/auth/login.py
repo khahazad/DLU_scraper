@@ -71,9 +71,9 @@ def login(playwright: Playwright):
             return None, None
 
         print("Login successful")
-        print(" Current URL: {page.url}\n")
-        print("Page title: {page.title()}\n")
-        print("{page.content()[:10000]}")
+        print("\nCurrent URL: "+{page.url})
+        print("\n"+Page title: {page.title()})
+        print("\n"+{page.content()[:2000]})
         return browser, context
 
     # --- ANY OTHER CASE: Cloudflare or unexpected page ---
