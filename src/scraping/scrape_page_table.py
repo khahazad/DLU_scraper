@@ -17,6 +17,17 @@ def scrape_first_table(context, url, pid_column=None, key="auto"):
     page = context.new_page()
     page.goto(url, wait_until="domcontentloaded")
 
+    page.goto(url, wait_until="domcontentloaded")
+
+try:
+    page.wait_for_selector("table", timeout=10000)
+except Exception:
+    raise RuntimeError(
+        f"No table found after 10s on page: {url}\n"
+        f"Current URL: {page.url}\n"
+        f"Page title: {page.title()}"
+    )
+    
     soup = BeautifulSoup(page.content(), "html.parser")
     table = soup.find("table")
     if table is None:
