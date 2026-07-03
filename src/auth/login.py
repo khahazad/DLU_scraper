@@ -75,17 +75,32 @@ def login(playwright: Playwright):
         page.get_by_role("button", name="Sign in").click()
 
         # Give the page a moment to update the DOM
-        page.wait_for_timeout(500)
-
-        # --- CRITICAL CHECK ---
-        # If the login form is still visible → login failed
+        page.wait_for_timeout(3000)
+        
+        html = page.content()
+        
+        print("After login URL:", page.url)
+        print("After login title:", page.title())
+        
+        if (
+            page.title() == "Just a moment..."
+            or "challenges.cloudflare.com" in html
+        ):
+            raise RuntimeError(
+                f"Cloudflare detected after login\n"
+                f"Current URL: {page.url}\n"
+                f"Page title: {page.title()}\n"
+                f"Page content (first 10000 chars):\n{html[:10000]}"
+            )
+        
         if login_form.is_visible():
             print("Login failed: login form still visible")
             context.close()
             browser.close()
             return None, None
-
+        
         print("Login successful")
+        
         return browser, context
 
     # --- ANY OTHER CASE: Cloudflare or unexpected page ---
