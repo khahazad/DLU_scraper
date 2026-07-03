@@ -10,11 +10,11 @@ def login(playwright: Playwright):
     browser = playwright.chromium.launch(headless=True)
 
     context = browser.new_context(
-        java_script_enabled=True,
+        java_script_enabled=True,        
         user_agent=(
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
             "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/120.0.0.0 Safari/537.36"
+            "Chrome/126.0.0.0 Safari/537.36"
         ),
         viewport={"width": 1280, "height": 800},
     )
