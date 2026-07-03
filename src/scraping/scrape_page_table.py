@@ -24,7 +24,7 @@ def scrape_first_table(context, url, pid_column=None, key="auto"):
             f"No table found after 10s on page: {url}\n"
             f"Current URL: {page.url}\n"
             f"Page title: {page.title()}\n"
-            f"Page content (first 2000 chars):\n{page.content()[:2000]}"
+            f"Page content (first 2000 chars):\n{page.content()[:5000]}"
     )
         
     soup = BeautifulSoup(page.content(), "html.parser")
