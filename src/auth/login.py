@@ -50,8 +50,8 @@ def login(playwright: Playwright):
     # --- CASE 0: Cloudflare before login ---
     if (
         title == "Just a moment..."
-        or "challenges.cloudflare.com" in html
-        or "/cdn-cgi/challenge-platform/" in html
+        #or "challenges.cloudflare.com" in html
+        #or "/cdn-cgi/challenge-platform/" in html
     ):
         context.close()
         browser.close()
