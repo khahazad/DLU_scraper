@@ -1,5 +1,6 @@
 import re
 from bs4 import BeautifulSoup
+from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 
 def scrape_first_table(context, url, pid_column=None, key="auto"):
     """
@@ -15,17 +16,33 @@ def scrape_first_table(context, url, pid_column=None, key="auto"):
     """
 
     page = context.new_page()
-    page.goto(url, wait_until="networkidle")
-
+    
     try:
-        page.wait_for_selector("table", timeout=20000)
-    except Exception:
+        page.goto(url, wait_until="domcontentloaded", timeout=30000)
+    
+        try:
+            page.wait_for_selector("table", timeout=20000)
+        except Exception:
+            html = page.content()
+    
+            raise RuntimeError(
+                f"No table found after 20s on page: {url}\n"
+                f"Current URL: {page.url}\n"
+                f"Page title: {page.title()}\n"
+                f"Cloudflare detected: {'challenges.cloudflare.com' in html}\n"
+                f"Page content (first 10000 chars):\n{html[:10000]}"
+            )
+    
+    except PlaywrightTimeoutError:
+        html = page.content() if not page.is_closed() else ""
+    
         raise RuntimeError(
-            f"No table found after 20s on page: {url}\n"
-            f"Current URL: {page.url}\n"
-            f"Page title: {page.title()}\n"
-            f"Page content (first 10000 chars):\n{page.content()[:10000]}"
-    )
+            f"Timeout while loading page: {url}\n"
+            f"Current URL: {page.url if not page.is_closed() else 'page closed'}\n"
+            f"Page title: {page.title() if not page.is_closed() else 'page closed'}\n"
+            f"Cloudflare detected: {'challenges.cloudflare.com' in html}\n"
+            f"Page content (first 10000 chars):\n{html[:10000]}"
+        )
         
     soup = BeautifulSoup(page.content(), "html.parser")
     table = soup.find("table")
