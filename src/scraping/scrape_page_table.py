@@ -16,17 +16,15 @@ def scrape_first_table(context, url, pid_column=None, key="auto"):
 
     page = context.new_page()
     page.goto(url, wait_until="networkidle")
-    page.wait_for_timeout(15000)
-    print("Page title after waiting:", page.title())
 
     try:
-        page.wait_for_selector("table", timeout=10000)
+        page.wait_for_selector("table", timeout=20000)
     except Exception:
         raise RuntimeError(
-            f"No table found after 10s on page: {url}\n"
+            f"No table found after 20s on page: {url}\n"
             f"Current URL: {page.url}\n"
             f"Page title: {page.title()}\n"
-            f"Page content (first 2000 chars):\n{page.content()[:5000]}"
+            f"Page content (first 10000 chars):\n{page.content()[:10000]}"
     )
         
     soup = BeautifulSoup(page.content(), "html.parser")
