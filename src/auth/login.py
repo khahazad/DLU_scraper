@@ -45,6 +45,21 @@ def login(playwright: Playwright):
     page = context.new_page()
     page.goto("https://demonicscans.org/signin.php", wait_until="domcontentloaded")
 
+    # Vérification Cloudflare avant toute tentative de login
+    html = page.content()
+    
+    # --- CASE 0: Cloudflare detected on login page ---
+    if (
+        page.title() == "Just a moment..."
+        or "challenges.cloudflare.com" in html
+    ):
+        raise RuntimeError(
+            f"Cloudflare detected on login page\n"
+            f"Current URL: {page.url}\n"
+            f"Page title: {page.title()}\n"
+            f"Page content (first 10000 chars):\n{html[:10000]}"
+        )
+        
     # --- CASE 1: Already signed in ---
     if page.locator("text=You are already signed in").is_visible():
         print("Already signed in")
@@ -71,9 +86,6 @@ def login(playwright: Playwright):
             return None, None
 
         print("Login successful")
-        print("\nCurrent URL: "+{page.url})
-        print("\n"+Page title: {page.title()})
-        print("\n"+{page.content()[:2000]})
         return browser, context
 
     # --- ANY OTHER CASE: Cloudflare or unexpected page ---
