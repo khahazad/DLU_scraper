@@ -34,9 +34,8 @@ def login(playwright: Playwright):
         print("Already signed in")
         return browser, context
 
-    # --- CASE 2: Login form available ---
     login_form = page.locator("text=Sign in to your account")
-
+    # --- CASE 2: Login form available ---
     if login_form.is_visible():
         print("Signing in to your account")
 
@@ -56,6 +55,9 @@ def login(playwright: Playwright):
             return None, None
 
         print("Login successful")
+        print(" Current URL: {page.url}\n")
+        print("Page title: {page.title()}\n")
+        print("{page.content()[:10000]}")
         return browser, context
 
     # --- ANY OTHER CASE: Cloudflare or unexpected page ---
