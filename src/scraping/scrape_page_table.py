@@ -20,17 +20,13 @@ def scrape_first_table(context, url, pid_column=None, key="auto"):
     try:
         page.wait_for_selector("table", timeout=10000)
     except Exception:
-        html = page.content()
-    
-        with open("debug.html", "w", encoding="utf-8") as f:
-            f.write(html)
-    
         raise RuntimeError(
             f"No table found after 10s on page: {url}\n"
             f"Current URL: {page.url}\n"
-            f"Page title: {page.title()}"
-        )
-    
+            f"Page title: {page.title()}\n"
+            f"Page content (first 2000 chars):\n{page.content()[:2000]}"
+    )
+        
     soup = BeautifulSoup(page.content(), "html.parser")
     table = soup.find("table")
     if table is None:
