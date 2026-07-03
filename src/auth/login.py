@@ -14,7 +14,7 @@ def login(playwright: Playwright):
             "--disable-dev-shm-usage",
         ],
     )
-    
+
     context = browser.new_context(
         java_script_enabled=True,
         user_agent=(
@@ -34,38 +34,42 @@ def login(playwright: Playwright):
             "Accept-Language": "en-US,en;q=0.9,fr-FR;q=0.8,fr;q=0.7",
         },
     )
-    
+
     # Reduce bandwidth
     #context.route("**/*", lambda route, request: (
     #    route.abort()
     #    if request.resource_type in ["image", "stylesheet"]
     #    else route.continue_()
     #))
-
     page = context.new_page()
     page.goto("https://demonicscans.org/signin.php", wait_until="domcontentloaded")
 
-    # Vérification Cloudflare avant toute tentative de login
     html = page.content()
-    
-    # --- CASE 0: Cloudflare detected on login page ---
+    title = page.title()
+
+    # --- CASE 0: Cloudflare before login ---
     if (
-        page.title() == "Just a moment..."
+        title == "Just a moment..."
         or "challenges.cloudflare.com" in html
+        or "/cdn-cgi/challenge-platform/" in html
     ):
+        context.close()
+        browser.close()
+
         raise RuntimeError(
-            f"Cloudflare detected on login page\n"
+            f"Cloudflare detected before login\n"
             f"Current URL: {page.url}\n"
-            f"Page title: {page.title()}\n"
-            f"Page content (first 10000 chars):\n{html[:10000]}"
+            f"Page title: {title}\n"
+            #f"Page content (first 10000 chars):\n{html[:10000]}"
         )
-        
+
     # --- CASE 1: Already signed in ---
     if page.locator("text=You are already signed in").is_visible():
         print("Already signed in")
         return browser, context
 
     login_form = page.locator("text=Sign in to your account")
+
     # --- CASE 2: Login form available ---
     if login_form.is_visible():
         print("Signing in to your account")
@@ -76,35 +80,48 @@ def login(playwright: Playwright):
 
         # Give the page a moment to update the DOM
         page.wait_for_timeout(3000)
-        
+
         html = page.content()
-        
+        title = page.title()
+
         print("After login URL:", page.url)
-        print("After login title:", page.title())
-        
+        print("After login title:", title)
+
+        # --- CASE 3: Cloudflare after login ---
         if (
-            page.title() == "Just a moment..."
+            title == "Just a moment..."
             or "challenges.cloudflare.com" in html
+            or "/cdn-cgi/challenge-platform/" in html
         ):
+            context.close()
+            browser.close()
+
             raise RuntimeError(
                 f"Cloudflare detected after login\n"
                 f"Current URL: {page.url}\n"
-                f"Page title: {page.title()}\n"
-                f"Page content (first 10000 chars):\n{html[:10000]}"
+                f"Page title: {title}\n"
+                #f"Page content (first 10000 chars):\n{html[:10000]}"
             )
-        
+
+        # --- CASE 4: Login failed ---
         if login_form.is_visible():
             print("Login failed: login form still visible")
             context.close()
             browser.close()
             return None, None
-        
+
         print("Login successful")
-        
         return browser, context
 
-    # --- ANY OTHER CASE: Cloudflare or unexpected page ---
-    print("Login page not available — skipping run.")
+    # --- ANY OTHER CASE ---
+    html = page.content()
+
     context.close()
     browser.close()
-    return None, None
+
+    raise RuntimeError(
+        f"Login page not available\n"
+        f"Current URL: {page.url}\n"
+        f"Page title: {page.title()}\n"
+        f"Page content (first 10000 chars):\n{html[:10000]}"
+    )
