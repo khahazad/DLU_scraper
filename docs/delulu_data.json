@@ -61,7 +61,7 @@
     "gold": 2664536541,
     "gems": 0,
     "last_donation": "2026-04-26 12:05:42",
-    "Rank": "313"
+    "Rank": "298"
   },
   "19197": {
     "Player": "Rodcity",
@@ -82,7 +82,7 @@
     "Joined": "2025-10-15 22:42:44",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1388",
+    "PvP": "1422",
     "gold": 185159930,
     "gems": 0,
     "last_donation": "2026-05-22 19:06:02"
@@ -94,22 +94,22 @@
   },
   "22387": {
     "Player": "[DLU] TheHaser",
-    "Level": "5984",
+    "Level": "5985",
     "Role": "Member",
     "Joined": "2026-02-16 13:48:32",
     "Login": "2026-07-13",
     "Class": "Warrior",
-    "PvP": "2664",
+    "PvP": "2702",
     "gold": 10000000,
     "gems": 0,
     "last_donation": "2026-02-23 01:19:20",
-    "Rank": "160"
+    "Rank": "125"
   },
   "25745": {
     "gold": 30000,
     "gems": 0,
     "last_donation": "2025-10-10 16:15:54",
-    "Rank": "14"
+    "Rank": "16"
   },
   "27180": {
     "Player": "Zeydra",
@@ -157,7 +157,7 @@
     "Joined": "2025-10-28 22:01:46",
     "Login": "2026-07-11",
     "Class": "Cleric",
-    "PvP": "812",
+    "PvP": "838",
     "gold": 21970000,
     "gems": 0,
     "last_donation": "2026-04-02 10:53:33"
@@ -227,7 +227,7 @@
     "Joined": "2026-01-19 03:25:22",
     "Login": "2026-07-12",
     "Class": "Cleric",
-    "PvP": "858",
+    "PvP": "888",
     "gold": 176599107,
     "gems": 0,
     "last_donation": "2026-06-19 09:27:34"
@@ -249,15 +249,16 @@
   },
   "42958": {
     "Player": "EnemyOfWorlD",
-    "Level": "6082",
+    "Level": "6084",
     "Role": "Member",
     "Joined": "2026-04-02 12:58:33",
     "Login": "2026-07-13",
     "Class": "Cleric",
-    "PvP": "1682",
+    "PvP": "1708",
     "gold": 422855571,
     "gems": 0,
-    "last_donation": "2026-06-17 11:32:43"
+    "last_donation": "2026-06-17 11:32:43",
+    "Rank": "235"
   },
   "43275": {
     "Player": "[DLU] Bhan_bhai",
@@ -283,22 +284,22 @@
   },
   "45752": {
     "Player": "[DLU]Stillslim",
-    "Level": "4718",
+    "Level": "4719",
     "Role": "Member",
     "Joined": "2025-10-10 12:58:44",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1218",
+    "PvP": "1234",
     "gold": 866523000,
     "gems": 100,
     "last_donation": "2026-06-01 14:34:53",
-    "Rank": "209"
+    "Rank": "223"
   },
   "46958": {
     "gold": 10000,
     "gems": 0,
     "last_donation": "2025-10-10 15:32:32",
-    "Rank": "348"
+    "Rank": "296"
   },
   "47205": {
     "Player": "[DLU] Demon king lloyd fontra",
@@ -307,7 +308,7 @@
     "Joined": "2026-03-10 20:35:40",
     "Login": "2026-07-13",
     "Class": "Warrior",
-    "PvP": "332",
+    "PvP": "362",
     "gold": 2947337,
     "gems": 0,
     "last_donation": "2026-04-26 12:34:34"
@@ -326,7 +327,7 @@
     "gold": 20000,
     "gems": 0,
     "last_donation": "2025-10-10 20:40:05",
-    "Rank": "305"
+    "Rank": "416"
   },
   "50155": {
     "Player": "ESCANOR AKA HIM",
@@ -335,11 +336,11 @@
     "Joined": "2026-01-15 01:17:46",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1884",
+    "PvP": "1906",
     "gold": 13490005,
     "gems": 0,
     "last_donation": "2026-03-28 17:45:18",
-    "Rank": "224"
+    "Rank": "345"
   },
   "50634": {
     "gold": 15000,
@@ -397,11 +398,10 @@
     "Joined": "2025-10-30 00:49:19",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1190",
+    "PvP": "1216",
     "gold": 16927068,
     "gems": 0,
-    "last_donation": "2026-06-13 18:13:21",
-    "Rank": "413"
+    "last_donation": "2026-06-13 18:13:21"
   },
   "54422": {
     "gold": 1000,
@@ -435,7 +435,7 @@
     "Joined": "2025-12-13 23:46:14",
     "Login": "2026-07-13",
     "Class": "Mage",
-    "PvP": "2406",
+    "PvP": "2452",
     "gold": 177170296,
     "gems": 0,
     "last_donation": "2026-07-03 17:00:18"
@@ -499,12 +499,12 @@
   },
   "62327": {
     "Player": "[DLU]PËRVY SÁGÉ",
-    "Level": "4405",
+    "Level": "4406",
     "Role": "Member",
     "Joined": "2025-12-13 18:28:52",
-    "Login": "2026-07-12",
+    "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1884",
+    "PvP": "1918",
     "gold": 170184892,
     "gems": 0,
     "last_donation": "2026-06-13 17:21:45"
@@ -517,8 +517,7 @@
   "63970": {
     "gold": 10000,
     "gems": 0,
-    "last_donation": "2025-10-12 01:04:01",
-    "Rank": "419"
+    "last_donation": "2025-10-12 01:04:01"
   },
   "64487": {
     "Player": "[DLU] zookeeper",
@@ -527,11 +526,11 @@
     "Joined": "2025-12-11 17:25:16",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1158",
+    "PvP": "1112",
     "gold": 15318616,
     "gems": 48,
     "last_donation": "2026-07-04 17:04:00",
-    "Rank": "265"
+    "Rank": "304"
   },
   "65425": {
     "gold": 90000,
@@ -579,15 +578,16 @@
   },
   "67206": {
     "Player": "[DLU]Codewanderer",
-    "Level": "1642",
+    "Level": "1652",
     "Role": "Member",
     "Joined": "2025-11-27 10:14:37",
     "Login": "2026-07-13",
     "Class": "Warrior",
-    "PvP": "656",
+    "PvP": "664",
     "gold": 47702269,
     "gems": 58,
-    "last_donation": "2026-06-19 18:05:32"
+    "last_donation": "2026-06-19 18:05:32",
+    "Rank": "401"
   },
   "67820": {
     "Player": "[DLU]StellyElly",
@@ -596,11 +596,11 @@
     "Joined": "2026-01-19 08:34:53",
     "Login": "2026-07-13",
     "Class": "Cleric",
-    "PvP": "1308",
+    "PvP": "1328",
     "gold": 2916317,
     "gems": 0,
     "last_donation": "2026-06-08 23:07:15",
-    "Rank": "357"
+    "Rank": "378"
   },
   "68996": {
     "Player": "AkeSora",
@@ -630,7 +630,7 @@
   },
   "71214": {
     "Player": "Solo king",
-    "Level": "1985",
+    "Level": "1986",
     "Role": "Member",
     "Joined": "2025-12-06 16:33:34",
     "Login": "2026-07-13",
@@ -647,11 +647,10 @@
     "Joined": "2025-10-16 17:01:41",
     "Login": "2026-07-13",
     "Class": "Cleric",
-    "PvP": "962",
+    "PvP": "950",
     "gold": 37921661,
     "gems": 75,
-    "last_donation": "2026-04-28 00:46:50",
-    "Rank": "390"
+    "last_donation": "2026-04-28 00:46:50"
   },
   "71423": {
     "gold": 1000,
@@ -660,7 +659,7 @@
   },
   "72338": {
     "Player": "[DLU] Mr_Devil",
-    "Level": "914",
+    "Level": "915",
     "Role": "Member",
     "Joined": "2026-01-16 00:01:22",
     "Login": "2026-07-13",
@@ -687,12 +686,12 @@
   },
   "73058": {
     "Player": "Jammeloy23",
-    "Level": "3293",
+    "Level": "3295",
     "Role": "Member",
     "Joined": "2026-05-29 21:36:42",
     "Login": "2026-07-13",
     "Class": "Warrior",
-    "PvP": "932",
+    "PvP": "942",
     "gold": 151000000,
     "gems": 0,
     "last_donation": "2026-06-25 19:10:04"
@@ -758,11 +757,11 @@
     "Joined": "2026-01-18 23:27:07",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "2720",
+    "PvP": "2724",
     "gold": 81058883,
     "gems": 0,
     "last_donation": "2026-06-01 17:09:38",
-    "Rank": "179"
+    "Rank": "256"
   },
   "76231": {
     "Player": "[DLU]Immortal Death God",
@@ -771,7 +770,7 @@
     "Joined": "2026-01-19 00:57:51",
     "Login": "2026-07-13",
     "Class": "Warrior",
-    "PvP": "1588",
+    "PvP": "1622",
     "gold": 103483690,
     "gems": 0,
     "last_donation": "2026-05-01 08:56:14"
@@ -798,7 +797,7 @@
     "Joined": "2025-10-11 10:39:11",
     "Login": "2026-07-11",
     "Class": "Warrior",
-    "PvP": "1728",
+    "PvP": "1732",
     "gold": 238025579,
     "gems": 55,
     "last_donation": "2026-03-21 14:36:24"
@@ -864,7 +863,7 @@
     "Level": "1222",
     "Role": "Member",
     "Joined": "2025-12-24 16:25:40",
-    "Login": "2026-07-12",
+    "Login": "2026-07-13",
     "Class": "Cleric",
     "PvP": "0",
     "gold": 5000000,
@@ -959,11 +958,10 @@
     "Joined": "2026-01-19 19:45:52",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "674",
+    "PvP": "732",
     "gold": 6987791,
     "gems": 0,
-    "last_donation": "2026-04-08 03:27:21",
-    "Rank": "433"
+    "last_donation": "2026-04-08 03:27:21"
   },
   "78730": {
     "Player": "eniac101",
@@ -986,12 +984,12 @@
   },
   "79036": {
     "Player": "Miiwiipii",
-    "Level": "682",
+    "Level": "683",
     "Role": "Member",
     "Joined": "2026-06-26 19:27:10",
     "Login": "2026-07-13",
     "Class": "Mage",
-    "PvP": "374"
+    "PvP": "384"
   },
   "79059": {
     "gold": 9286000,
@@ -1005,29 +1003,29 @@
   },
   "79435": {
     "Player": "[DLU] Tiga92",
-    "Level": "5342",
+    "Level": "5345",
     "Role": "Member",
     "Joined": "2025-10-10 12:54:26",
     "Login": "2026-07-13",
     "Class": "Mage",
-    "PvP": "2486",
+    "PvP": "2472",
     "gold": 27372874,
     "gems": 0,
     "last_donation": "2026-02-10 17:11:30",
-    "Rank": "298"
+    "Rank": "116"
   },
   "79439": {
     "Player": "[DLU] Purple Griffin",
-    "Level": "5005",
+    "Level": "5007",
     "Role": "Member",
     "Joined": "2026-02-16 13:35:34",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1994",
+    "PvP": "1996",
     "gold": 5475202,
     "gems": 0,
     "last_donation": "2026-06-10 17:10:14",
-    "Rank": "134"
+    "Rank": "102"
   },
   "79595": {
     "Player": "[DLU] RayAiden",
@@ -1053,15 +1051,16 @@
   },
   "80404": {
     "Player": "shidox",
-    "Level": "8090",
+    "Level": "8091",
     "Role": "Member",
     "Joined": "2025-10-10 17:11:43",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1858",
+    "PvP": "1874",
     "gold": 31820000,
     "gems": 0,
-    "last_donation": "2026-04-17 08:17:32"
+    "last_donation": "2026-04-17 08:17:32",
+    "Rank": "435"
   },
   "80459": {
     "gold": 100000,
@@ -1089,7 +1088,7 @@
     "gold": 460000,
     "gems": 0,
     "last_donation": "2025-11-05 20:05:37",
-    "Rank": "207"
+    "Rank": "340"
   },
   "81041": {
     "gold": 5000,
@@ -1142,13 +1141,13 @@
     "gold": 30000,
     "gems": 0,
     "last_donation": "2025-10-12 16:00:38",
-    "Rank": "94"
+    "Rank": "204"
   },
   "81910": {
     "gold": 500000,
     "gems": 0,
     "last_donation": "2025-10-15 22:17:21",
-    "Rank": "96"
+    "Rank": "14"
   },
   "81969": {
     "gold": 10000,
@@ -1164,7 +1163,7 @@
     "gold": 2000,
     "gems": 0,
     "last_donation": "2025-10-11 06:33:26",
-    "Rank": "195"
+    "Rank": "171"
   },
   "82134": {
     "Player": "[DLU] SWORD GOD",
@@ -1173,7 +1172,7 @@
     "Joined": "2025-10-28 22:22:28",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1938",
+    "PvP": "1952",
     "gold": 129328795,
     "gems": 0,
     "last_donation": "2026-03-30 22:25:12"
@@ -1217,11 +1216,11 @@
     "Joined": "2026-06-17 09:17:47",
     "Login": "2026-07-12",
     "Class": "Cleric",
-    "PvP": "808"
+    "PvP": "794"
   },
   "87769": {
     "Player": "[DLU] HEAVENLY DEMON",
-    "Level": "3618",
+    "Level": "3620",
     "Role": "Member",
     "Joined": "2026-03-17 13:45:18",
     "Login": "2026-07-13",
@@ -1230,32 +1229,32 @@
     "gold": 147432588,
     "gems": 0,
     "last_donation": "2026-06-24 11:50:37",
-    "Rank": "295"
+    "Rank": "270"
   },
   "87870": {
     "Player": "[DLU] BADBOY",
-    "Level": "6555",
+    "Level": "6556",
     "Role": "Vice",
     "Joined": "2025-12-13 17:12:34",
-    "Login": "2026-07-12",
+    "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1712",
+    "PvP": "1746",
     "gold": 192027342,
     "gems": 0,
     "last_donation": "2026-03-19 18:19:00"
   },
   "88460": {
     "Player": "[DLU] Kratos in isekai",
-    "Level": "4385",
+    "Level": "4391",
     "Role": "Leader",
     "Joined": "2025-10-28 22:05:14",
     "Login": "2026-07-13",
     "Class": "Cleric",
-    "PvP": "1784",
+    "PvP": "1768",
     "gold": 578091841,
     "gems": 0,
     "last_donation": "2026-04-03 17:12:48",
-    "Rank": "223"
+    "Rank": "269"
   },
   "88604": {
     "gold": 10000,
@@ -1265,7 +1264,8 @@
   "88617": {
     "gold": 100000,
     "gems": 0,
-    "last_donation": "2025-10-13 01:37:33"
+    "last_donation": "2025-10-13 01:37:33",
+    "Rank": "302"
   },
   "88720": {
     "Player": "[Daddy DELULU The Delusional Senpai]Tahmid_The Conqueror of Grakthar",
@@ -1291,19 +1291,19 @@
     "Joined": "2025-12-10 15:13:21",
     "Login": "2026-06-28",
     "Class": "Cleric",
-    "PvP": "1536",
+    "PvP": "1590",
     "gold": 1851578,
     "gems": 0,
     "last_donation": "2026-04-24 01:40:10"
   },
   "89292": {
     "Player": "Atreus [Loki] [God of Mischief] [Killer of All Father ODIN] [Son of Kratos] [Bringer of Ragnarok]",
-    "Level": "212",
+    "Level": "213",
     "Role": "Member",
     "Joined": "2026-06-21 16:38:38",
-    "Login": "2026-07-12",
+    "Login": "2026-07-13",
     "Class": "Cleric",
-    "PvP": "224"
+    "PvP": "208"
   },
   "89634": {
     "gold": 13000,
@@ -1327,7 +1327,7 @@
     "Joined": "2026-01-11 09:14:42",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1646",
+    "PvP": "1670",
     "gold": 84021647,
     "gems": 0,
     "last_donation": "2026-05-03 03:49:49"
@@ -1344,15 +1344,16 @@
   },
   "90465": {
     "Player": "[DLU] K-Azad",
-    "Level": "6186",
+    "Level": "6190",
     "Role": "Vice",
     "Joined": "2025-10-16 13:48:23",
-    "Login": "2026-07-12",
+    "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "2700",
+    "PvP": "2730",
     "gold": 827993566,
     "gems": 1,
-    "last_donation": "2026-04-30 00:05:24"
+    "last_donation": "2026-04-30 00:05:24",
+    "Rank": "106"
   },
   "90837": {
     "gold": 71000,
@@ -1371,12 +1372,12 @@
   },
   "91205": {
     "Player": "[DLU] Asierigle",
-    "Level": "3779",
+    "Level": "3780",
     "Role": "Member",
     "Joined": "2026-01-19 08:35:09",
     "Login": "2026-07-13",
     "Class": "Mage",
-    "PvP": "1716",
+    "PvP": "1750",
     "gold": 51180000,
     "gems": 0,
     "last_donation": "2026-03-13 21:42:16"
@@ -1388,7 +1389,7 @@
     "Joined": "2025-11-27 07:38:30",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "834",
+    "PvP": "884",
     "gold": 33874659,
     "gems": 0,
     "last_donation": "2026-05-10 21:12:20"
@@ -1426,13 +1427,13 @@
     "gold": 10000,
     "gems": 10,
     "last_donation": "2025-10-09 15:52:35",
-    "Rank": "281"
+    "Rank": "65"
   },
   "93112": {
     "gold": 12850000,
     "gems": 0,
     "last_donation": "2025-12-05 21:01:27",
-    "Rank": "445"
+    "Rank": "338"
   },
   "93209": {
     "gold": 383076,
@@ -1462,12 +1463,12 @@
   },
   "93488": {
     "Player": "Ainzy",
-    "Level": "1949",
+    "Level": "1950",
     "Role": "Member",
     "Joined": "2026-01-19 11:02:30",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "954",
+    "PvP": "986",
     "gold": 5000000,
     "gems": 0,
     "last_donation": "2026-03-18 16:17:28"
@@ -1522,7 +1523,7 @@
     "gold": 11000,
     "gems": 0,
     "last_donation": "2025-10-09 16:11:13",
-    "Rank": "171"
+    "Rank": "243"
   },
   "96328": {
     "Player": "[DLU] Mayavi [SOLULU]",
@@ -1566,7 +1567,7 @@
     "gold": 46053,
     "gems": 0,
     "last_donation": "2025-11-14 06:55:23",
-    "Rank": "473"
+    "Rank": "352"
   },
   "98459": {
     "gold": 36000,
@@ -1588,7 +1589,8 @@
   "98932": {
     "gold": 18480,
     "gems": 0,
-    "last_donation": "2025-10-10 09:39:00"
+    "last_donation": "2025-10-10 09:39:00",
+    "Rank": "96"
   },
   "99169": {
     "Player": "[DLU] ThatOneEnjoyer",
@@ -1609,7 +1611,7 @@
     "Joined": "2025-10-15 21:50:04",
     "Login": "2026-07-12",
     "Class": "Warrior",
-    "PvP": "2564",
+    "PvP": "2600",
     "gold": 1132003979,
     "gems": 2,
     "last_donation": "2026-05-27 16:59:49"
@@ -1672,7 +1674,7 @@
     "Joined": "2026-01-19 20:16:33",
     "Login": "2026-07-13",
     "Class": "Warrior",
-    "PvP": "834",
+    "PvP": "856",
     "gold": 5375210,
     "gems": 0,
     "last_donation": "2026-02-18 22:25:47"
@@ -1694,9 +1696,9 @@
     "Level": "6400",
     "Role": "Vice",
     "Joined": "2025-12-13 17:39:33",
-    "Login": "2026-07-12",
+    "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1804",
+    "PvP": "1850",
     "gold": 1811955962,
     "gems": 0,
     "last_donation": "2026-07-02 23:47:08"
@@ -1737,11 +1739,11 @@
     "Joined": "2025-10-30 20:17:53",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "2292",
+    "PvP": "2328",
     "gold": 31055000,
     "gems": 0,
     "last_donation": "2026-02-12 23:06:49",
-    "Rank": "241"
+    "Rank": "286"
   },
   "101544": {
     "gold": 1000,
@@ -1828,11 +1830,11 @@
     "Joined": "2026-01-19 00:59:29",
     "Login": "2026-07-13",
     "Class": "Mage",
-    "PvP": "2638",
+    "PvP": "2658",
     "gold": 48164316,
     "gems": 0,
     "last_donation": "2026-03-21 18:00:57",
-    "Rank": "27"
+    "Rank": "64"
   },
   "105377": {
     "Player": "[DLU] amo11",
@@ -1902,13 +1904,13 @@
     "gold": 25875172,
     "gems": 0,
     "last_donation": "2026-02-19 10:13:44",
-    "Rank": "275"
+    "Rank": "320"
   },
   "106495": {
     "gold": 10407066,
     "gems": 0,
     "last_donation": "2026-01-11 17:40:59",
-    "Rank": "202"
+    "Rank": "346"
   },
   "106829": {
     "Player": "[DLU]Tailspin",
@@ -1917,7 +1919,7 @@
     "Joined": "2025-12-14 17:57:15",
     "Login": "2026-07-01",
     "Class": "Cleric",
-    "PvP": "1732",
+    "PvP": "1724",
     "gold": 159408322,
     "gems": 0,
     "last_donation": "2026-06-24 07:15:15"
@@ -1926,7 +1928,7 @@
     "gold": 51876180,
     "gems": 0,
     "last_donation": "2026-02-08 06:05:10",
-    "Rank": "110"
+    "Rank": "217"
   },
   "107735": {
     "Player": "[DLU] Stdimi",
@@ -1966,15 +1968,16 @@
   },
   "113205": {
     "Player": "[DLU] Ganelon",
-    "Level": "4895",
+    "Level": "4903",
     "Role": "Member",
     "Joined": "2026-02-16 13:20:33",
     "Login": "2026-07-13",
     "Class": "Cleric",
-    "PvP": "1630",
+    "PvP": "1672",
     "gold": 46312816,
     "gems": 0,
-    "last_donation": "2026-07-04 17:27:43"
+    "last_donation": "2026-07-04 17:27:43",
+    "Rank": "107"
   },
   "113559": {
     "gold": 2423122,
@@ -1985,7 +1988,7 @@
     "gold": 149059845,
     "gems": 0,
     "last_donation": "2026-03-07 02:59:09",
-    "Rank": "312"
+    "Rank": "209"
   },
   "114170": {
     "Player": "[DLU] Newbie420",
@@ -2003,7 +2006,7 @@
     "gold": 11767425,
     "gems": 0,
     "last_donation": "2026-04-24 03:27:37",
-    "Rank": "91"
+    "Rank": "99"
   },
   "116765": {
     "Player": "CRAZY WANDERER",
@@ -2024,20 +2027,20 @@
     "Joined": "2026-01-19 02:10:27",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1914",
+    "PvP": "1952",
     "gold": 20200000,
     "gems": 0,
     "last_donation": "2026-06-23 17:27:40",
-    "Rank": "309"
+    "Rank": "455"
   },
   "117960": {
     "Player": "[DLU] Darkstar",
-    "Level": "2301",
+    "Level": "2302",
     "Role": "Member",
     "Joined": "2026-02-20 15:23:03",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "738",
+    "PvP": "740",
     "gold": 2231584,
     "gems": 0,
     "last_donation": "2026-03-23 15:27:03"
@@ -2047,9 +2050,9 @@
     "Level": "5284",
     "Role": "Member",
     "Joined": "2026-02-16 16:16:14",
-    "Login": "2026-07-12",
+    "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "1194",
+    "PvP": "1228",
     "gold": 221912420,
     "gems": 0,
     "last_donation": "2026-07-04 01:21:43"
@@ -2061,7 +2064,7 @@
     "Joined": "2026-04-25 00:24:31",
     "Login": "2026-07-13",
     "Class": "Mage",
-    "PvP": "514"
+    "PvP": "496"
   },
   "120069": {
     "Player": "Draco08",
@@ -2108,7 +2111,7 @@
     "gold": 433616,
     "gems": 0,
     "last_donation": "2026-01-20 17:59:13",
-    "Rank": "170"
+    "Rank": "307"
   },
   "121491": {
     "gold": 500000,
@@ -2151,14 +2154,14 @@
     "Joined": "2026-02-16 13:48:28",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "748",
+    "PvP": "752",
     "gold": 4931648,
     "gems": 0,
     "last_donation": "2026-04-12 20:35:07"
   },
   "123608": {
     "Player": "[DLU] rap_pie",
-    "Level": "1622",
+    "Level": "1623",
     "Role": "Member",
     "Joined": "2025-12-25 19:32:18",
     "Login": "2026-07-13",
@@ -2196,7 +2199,7 @@
     "gold": 45000000,
     "gems": 0,
     "last_donation": "2026-03-29 19:28:17",
-    "Rank": "443"
+    "Rank": "446"
   },
   "128272": {
     "gold": 2187054,
@@ -2205,31 +2208,31 @@
   },
   "129521": {
     "Player": "[DLU] rzo",
-    "Level": "5049",
+    "Level": "5051",
     "Role": "Vice",
     "Joined": "2026-02-16 13:35:36",
     "Login": "2026-07-13",
     "Class": "Cleric",
-    "PvP": "2194",
+    "PvP": "2202",
     "gold": 211653029,
     "gems": 0,
     "last_donation": "2026-06-10 17:13:11",
-    "Rank": "184"
+    "Rank": "192"
   },
   "130982": {
     "Player": "[DLU] sameerc",
-    "Level": "736",
+    "Level": "737",
     "Role": "Member",
     "Joined": "2026-01-19 00:57:55",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "388"
+    "PvP": "408"
   },
   "134045": {
     "gold": 9023248,
     "gems": 0,
     "last_donation": "2026-03-22 18:24:14",
-    "Rank": "52"
+    "Rank": "56"
   },
   "135698": {
     "Player": "Jane -",
@@ -2244,7 +2247,7 @@
     "gold": 5360997,
     "gems": 0,
     "last_donation": "2026-03-13 10:30:36",
-    "Rank": "247"
+    "Rank": "213"
   },
   "139972": {
     "Player": "RagePanda",
@@ -2260,26 +2263,26 @@
   },
   "141209": {
     "Player": "[DLU] Hakurene",
-    "Level": "3233",
+    "Level": "3234",
     "Role": "Member",
     "Joined": "2026-03-22 13:09:34",
     "Login": "2026-07-13",
     "Class": "Mage",
-    "PvP": "1512",
-    "Rank": "294"
+    "PvP": "1548",
+    "Rank": "421"
   },
   "141722": {
     "Player": "Pink Sapphire",
-    "Level": "1824",
+    "Level": "1827",
     "Role": "Member",
     "Joined": "2026-05-07 00:06:47",
     "Login": "2026-07-13",
     "Class": "Cleric",
-    "PvP": "748",
+    "PvP": "772",
     "gold": 7878075,
     "gems": 0,
     "last_donation": "2026-06-18 18:51:06",
-    "Rank": "427"
+    "Rank": "353"
   },
   "143030": {
     "Player": "Gradion",
@@ -2288,7 +2291,7 @@
     "Joined": "2026-04-26 15:48:41",
     "Login": "2026-07-11",
     "Class": "Hunter",
-    "PvP": "810",
+    "PvP": "828",
     "gold": 100000000,
     "gems": 0,
     "last_donation": "2026-06-24 04:37:18"
@@ -2311,16 +2314,16 @@
     "gold": 1215387,
     "gems": 0,
     "last_donation": "2026-04-28 09:53:53",
-    "Rank": "272"
+    "Rank": "402"
   },
   "150848": {
     "Player": "[DLU] VeyraDemon",
-    "Level": "2205",
+    "Level": "2206",
     "Role": "Member",
     "Joined": "2026-03-28 23:25:20",
     "Login": "2026-07-13",
     "Class": "Hunter",
-    "PvP": "742",
+    "PvP": "802",
     "gold": 21535102,
     "gems": 0,
     "last_donation": "2026-05-30 05:32:05"
